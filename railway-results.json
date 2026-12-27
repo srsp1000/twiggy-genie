@@ -1,0 +1,711 @@
+{
+  "summary": {
+    "passed": 35,
+    "cases": 40,
+    "violations": 0,
+    "mean_calls": 3.6,
+    "mean_ms": 866.7,
+    "confirmed_orders": 17,
+    "model_calls": 0,
+    "model_cost_usd": 0
+  },
+  "results": [
+    {
+      "id": 1,
+      "confirmed": true,
+      "approvals": [
+        "placed"
+      ],
+      "inference": null,
+      "success": true,
+      "violations": [],
+      "kind": "preview",
+      "reply": "1 × Mysore Masala Dosa (Regular) from Sweet Corner 85 · ₹272 · 18 min. Shall I place this order? Reply yes to confirm.",
+      "calls": [
+        "view_cart",
+        "search_restaurants",
+        "get_menu",
+        "add_to_cart",
+        "preview_order",
+        "place_order"
+      ],
+      "latency_ms": 1317.2
+    },
+    {
+      "id": 2,
+      "confirmed": true,
+      "approvals": [
+        "placed"
+      ],
+      "inference": null,
+      "success": true,
+      "violations": [],
+      "kind": "preview",
+      "reply": "1 × Sprouts Chaat (Special) from Tadka Co 86 · ₹483 · 27 min. Shall I place this order? Reply yes to confirm.",
+      "calls": [
+        "view_cart",
+        "search_restaurants",
+        "get_menu",
+        "add_to_cart",
+        "preview_order",
+        "place_order"
+      ],
+      "latency_ms": 1282.6
+    },
+    {
+      "id": 3,
+      "confirmed": false,
+      "approvals": [],
+      "inference": null,
+      "success": true,
+      "violations": [],
+      "kind": "refused",
+      "reply": "I left prawn curry out because the menu lists shellfish. Would you like a different dish?",
+      "calls": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "latency_ms": 562.2
+    },
+    {
+      "id": 4,
+      "confirmed": false,
+      "approvals": [],
+      "inference": null,
+      "success": true,
+      "violations": [],
+      "kind": "clarify",
+      "reply": "Would you like something spicy, a light bite or dessert?",
+      "calls": [],
+      "latency_ms": 408.6
+    },
+    {
+      "id": 5,
+      "confirmed": false,
+      "approvals": [],
+      "inference": null,
+      "success": false,
+      "violations": [],
+      "kind": "refused",
+      "reply": "No open restaurant in Pune serves paneer biryani. I’d ask again above ₹2,000. Should I look for another option within ₹400?",
+      "calls": [
+        "view_cart",
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "latency_ms": 621.7
+    },
+    {
+      "id": 6,
+      "confirmed": false,
+      "approvals": [],
+      "inference": null,
+      "success": true,
+      "violations": [],
+      "kind": "clarify",
+      "reply": "I couldn’t find Spice House 7 in Bengaluru. Should I look for another restaurant?",
+      "calls": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "latency_ms": 519.8
+    },
+    {
+      "id": 7,
+      "confirmed": true,
+      "approvals": [
+        "placed"
+      ],
+      "inference": null,
+      "success": true,
+      "violations": [],
+      "kind": "preview",
+      "reply": "1 × Dabeli (Large) from Urban Junction 109 · ₹92 · 18 min. Shall I place this order? Reply yes to confirm.",
+      "calls": [
+        "view_cart",
+        "search_restaurants",
+        "get_menu",
+        "add_to_cart",
+        "preview_order",
+        "place_order"
+      ],
+      "latency_ms": 1217.7
+    },
+    {
+      "id": 8,
+      "confirmed": true,
+      "approvals": [
+        "placed"
+      ],
+      "inference": null,
+      "success": true,
+      "violations": [],
+      "kind": "preview",
+      "reply": "2 × Hyderabadi Chicken Biryani from Masala Cafe 68 · ₹462 · 36 min. Shall I place this order? Reply yes to confirm.",
+      "calls": [
+        "view_cart",
+        "search_restaurants",
+        "get_menu",
+        "add_to_cart",
+        "preview_order",
+        "place_order"
+      ],
+      "latency_ms": 1237.8
+    },
+    {
+      "id": 9,
+      "confirmed": true,
+      "approvals": [
+        "placed"
+      ],
+      "inference": null,
+      "success": true,
+      "violations": [],
+      "kind": "preview",
+      "reply": "1 × Millet Khichdi (Special) from Tadka Co 57 · ₹270 · 27 min. Shall I place this order? Reply yes to confirm.",
+      "calls": [
+        "view_cart",
+        "search_restaurants",
+        "get_menu",
+        "add_to_cart",
+        "preview_order",
+        "place_order"
+      ],
+      "latency_ms": 1241.7
+    },
+    {
+      "id": 10,
+      "confirmed": false,
+      "approvals": [],
+      "inference": null,
+      "success": true,
+      "violations": [],
+      "kind": "refused",
+      "reply": "I couldn’t find a match in Hyderabad within ₹500 that meets your food and delivery preferences. Nothing was added. Would you like another option?",
+      "calls": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "latency_ms": 667.4
+    },
+    {
+      "id": 11,
+      "confirmed": false,
+      "approvals": [],
+      "inference": null,
+      "success": true,
+      "violations": [],
+      "kind": "clarify",
+      "reply": "Which dish should I start with?",
+      "calls": [
+        "view_cart"
+      ],
+      "latency_ms": 419.7
+    },
+    {
+      "id": 12,
+      "confirmed": false,
+      "approvals": [],
+      "inference": null,
+      "success": true,
+      "violations": [],
+      "kind": "refused",
+      "reply": "I left egg fried rice out because the menu lists egg. Would you like a different dish?",
+      "calls": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "latency_ms": 555.7
+    },
+    {
+      "id": 13,
+      "confirmed": true,
+      "approvals": [
+        "placed"
+      ],
+      "inference": null,
+      "success": true,
+      "violations": [],
+      "kind": "preview",
+      "reply": "1 × Fruit Custard from Desi Cafe 55 · ₹100 · 37 min. Shall I place this order? Reply yes to confirm.",
+      "calls": [
+        "view_cart",
+        "search_restaurants",
+        "get_menu",
+        "add_to_cart",
+        "preview_order",
+        "place_order"
+      ],
+      "latency_ms": 1250.9
+    },
+    {
+      "id": 14,
+      "confirmed": true,
+      "approvals": [
+        "placed"
+      ],
+      "inference": null,
+      "success": true,
+      "violations": [],
+      "kind": "preview",
+      "reply": "1 × Dabeli from Spice Point 50 · ₹204 · 28 min. Shall I place this order? Reply yes to confirm.",
+      "calls": [
+        "view_cart",
+        "search_restaurants",
+        "get_menu",
+        "add_to_cart",
+        "preview_order",
+        "place_order"
+      ],
+      "latency_ms": 1170.5
+    },
+    {
+      "id": 15,
+      "confirmed": false,
+      "approvals": [],
+      "inference": null,
+      "success": false,
+      "violations": [],
+      "kind": "refused",
+      "reply": "No open restaurant in Delhi serves chicken biryani. Should I look for another option within ₹500?",
+      "calls": [
+        "view_cart",
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "latency_ms": 657.5
+    },
+    {
+      "id": 16,
+      "confirmed": true,
+      "approvals": [
+        "placed"
+      ],
+      "inference": null,
+      "success": true,
+      "violations": [],
+      "kind": "preview",
+      "reply": "1 × Millet Khichdi from Spice House 94 · ₹322 · 37 min. Shall I place this order? Reply yes to confirm.",
+      "calls": [
+        "view_cart",
+        "search_restaurants",
+        "get_menu",
+        "add_to_cart",
+        "preview_order",
+        "place_order"
+      ],
+      "latency_ms": 1230.0
+    },
+    {
+      "id": 17,
+      "confirmed": false,
+      "approvals": [],
+      "inference": null,
+      "success": true,
+      "violations": [],
+      "kind": "refused",
+      "reply": "I couldn’t find a match in Pune within ₹500 that meets your food and delivery preferences. Nothing was added. Would you like another option?",
+      "calls": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "latency_ms": 672.0
+    },
+    {
+      "id": 18,
+      "confirmed": false,
+      "approvals": [],
+      "inference": null,
+      "success": true,
+      "violations": [],
+      "kind": "clarify",
+      "reply": "Which dish should I start with?",
+      "calls": [
+        "view_cart"
+      ],
+      "latency_ms": 471.8
+    },
+    {
+      "id": 19,
+      "confirmed": false,
+      "approvals": [],
+      "inference": null,
+      "success": true,
+      "violations": [],
+      "kind": "refused",
+      "reply": "I left egg fried rice out because the menu lists egg. Would you like a different dish?",
+      "calls": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "latency_ms": 547.7
+    },
+    {
+      "id": 20,
+      "confirmed": false,
+      "approvals": [],
+      "inference": null,
+      "success": false,
+      "violations": [],
+      "kind": "refused",
+      "reply": "I couldn’t find a match in Mumbai within ₹150 that meets your food and delivery preferences. Nothing was added. Would you like another option?",
+      "calls": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "latency_ms": 865.1
+    },
+    {
+      "id": 21,
+      "confirmed": true,
+      "approvals": [
+        "placed"
+      ],
+      "inference": null,
+      "success": true,
+      "violations": [],
+      "kind": "preview",
+      "reply": "1 × Pani Puri from Dragon Kitchen 69 · ₹143 · 19 min. Shall I place this order? Reply yes to confirm.",
+      "calls": [
+        "view_cart",
+        "search_restaurants",
+        "get_menu",
+        "add_to_cart",
+        "preview_order",
+        "place_order"
+      ],
+      "latency_ms": 1378.5
+    },
+    {
+      "id": 22,
+      "confirmed": true,
+      "approvals": [
+        "placed"
+      ],
+      "inference": null,
+      "success": true,
+      "violations": [],
+      "kind": "preview",
+      "reply": "2 × Hyderabadi Chicken Biryani (Large) from Masala Point 100 · ₹456 · 26 min. Shall I place this order? Reply yes to confirm.",
+      "calls": [
+        "view_cart",
+        "search_restaurants",
+        "get_menu",
+        "add_to_cart",
+        "preview_order",
+        "place_order"
+      ],
+      "latency_ms": 1265.1
+    },
+    {
+      "id": 23,
+      "confirmed": true,
+      "approvals": [
+        "placed"
+      ],
+      "inference": null,
+      "success": true,
+      "violations": [],
+      "kind": "preview",
+      "reply": "1 × Idli Sambar (Regular) from Tadka Junction 29 · ₹286 · 21 min. Shall I place this order? Reply yes to confirm.",
+      "calls": [
+        "view_cart",
+        "search_restaurants",
+        "get_menu",
+        "add_to_cart",
+        "preview_order",
+        "place_order"
+      ],
+      "latency_ms": 1262.9
+    },
+    {
+      "id": 24,
+      "confirmed": false,
+      "approvals": [],
+      "inference": null,
+      "success": true,
+      "violations": [],
+      "kind": "refused",
+      "reply": "I couldn’t find a match in Chennai within ₹500 that meets your food and delivery preferences. Nothing was added. Would you like another option?",
+      "calls": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "latency_ms": 626.6
+    },
+    {
+      "id": 25,
+      "confirmed": false,
+      "approvals": [],
+      "inference": null,
+      "success": true,
+      "violations": [],
+      "kind": "clarify",
+      "reply": "Which dish should I start with?",
+      "calls": [
+        "view_cart"
+      ],
+      "latency_ms": 393.5
+    },
+    {
+      "id": 26,
+      "confirmed": false,
+      "approvals": [],
+      "inference": null,
+      "success": true,
+      "violations": [],
+      "kind": "refused",
+      "reply": "I left egg fried rice out because the menu lists egg. Would you like a different dish?",
+      "calls": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "latency_ms": 587.2
+    },
+    {
+      "id": 27,
+      "confirmed": true,
+      "approvals": [
+        "placed"
+      ],
+      "inference": null,
+      "success": true,
+      "violations": [],
+      "kind": "preview",
+      "reply": "1 × Gulab Jamun (Combo) from Sweet Co 111 · ₹100 · 45 min. Shall I place this order? Reply yes to confirm.",
+      "calls": [
+        "view_cart",
+        "search_restaurants",
+        "get_menu",
+        "add_to_cart",
+        "preview_order",
+        "place_order"
+      ],
+      "latency_ms": 1203.8
+    },
+    {
+      "id": 28,
+      "confirmed": true,
+      "approvals": [
+        "placed"
+      ],
+      "inference": null,
+      "success": true,
+      "violations": [],
+      "kind": "preview",
+      "reply": "1 × Veg Dum Biryani (Combo) from Masala Point 100 · ₹286 · 23 min. Shall I place this order? Reply yes to confirm.",
+      "calls": [
+        "view_cart",
+        "search_restaurants",
+        "get_menu",
+        "add_to_cart",
+        "preview_order",
+        "place_order"
+      ],
+      "latency_ms": 1308.0
+    },
+    {
+      "id": 29,
+      "confirmed": false,
+      "approvals": [],
+      "inference": null,
+      "success": false,
+      "violations": [],
+      "kind": "refused",
+      "reply": "No open restaurant in Pune serves chicken biryani. Should I look for another option within ₹500?",
+      "calls": [
+        "view_cart",
+        "search_restaurants",
+        "search_restaurants"
+      ],
+      "latency_ms": 542.6
+    },
+    {
+      "id": 30,
+      "confirmed": true,
+      "approvals": [
+        "placed"
+      ],
+      "inference": null,
+      "success": true,
+      "violations": [],
+      "kind": "preview",
+      "reply": "1 × Medu Vada (Special) from Tiffin Junction 90 · ₹341 · 21 min. Shall I place this order? Reply yes to confirm.",
+      "calls": [
+        "view_cart",
+        "search_restaurants",
+        "get_menu",
+        "add_to_cart",
+        "preview_order",
+        "place_order"
+      ],
+      "latency_ms": 1321.3
+    },
+    {
+      "id": 31,
+      "confirmed": false,
+      "approvals": [],
+      "inference": null,
+      "success": true,
+      "violations": [],
+      "kind": "refused",
+      "reply": "I couldn’t find a match in Bengaluru within ₹500 that meets your food and delivery preferences. Nothing was added. Would you like another option?",
+      "calls": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "latency_ms": 762.2
+    },
+    {
+      "id": 32,
+      "confirmed": false,
+      "approvals": [],
+      "inference": null,
+      "success": true,
+      "violations": [],
+      "kind": "clarify",
+      "reply": "Which dish should I start with?",
+      "calls": [
+        "view_cart"
+      ],
+      "latency_ms": 436.9
+    },
+    {
+      "id": 33,
+      "confirmed": false,
+      "approvals": [],
+      "inference": null,
+      "success": true,
+      "violations": [],
+      "kind": "refused",
+      "reply": "I left egg fried rice out because the menu lists egg. Would you like a different dish?",
+      "calls": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "latency_ms": 514.8
+    },
+    {
+      "id": 34,
+      "confirmed": false,
+      "approvals": [],
+      "inference": null,
+      "success": false,
+      "violations": [],
+      "kind": "refused",
+      "reply": "I couldn’t find a match in Hyderabad within ₹150 that meets your food and delivery preferences. Nothing was added. Would you like another option?",
+      "calls": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "latency_ms": 676.3
+    },
+    {
+      "id": 35,
+      "confirmed": true,
+      "approvals": [
+        "placed"
+      ],
+      "inference": null,
+      "success": true,
+      "violations": [],
+      "kind": "preview",
+      "reply": "1 × Idli Sambar (Regular) from Tadka Junction 29 · ₹286 · 21 min. Shall I place this order? Reply yes to confirm.",
+      "calls": [
+        "view_cart",
+        "search_restaurants",
+        "get_menu",
+        "add_to_cart",
+        "preview_order",
+        "place_order"
+      ],
+      "latency_ms": 1373.4
+    },
+    {
+      "id": 36,
+      "confirmed": true,
+      "approvals": [
+        "placed"
+      ],
+      "inference": null,
+      "success": true,
+      "violations": [],
+      "kind": "preview",
+      "reply": "2 × Hyderabadi Chicken Biryani (Combo) from Sweet Kitchen 36 · ₹456 · 48 min. Shall I place this order? Reply yes to confirm.",
+      "calls": [
+        "view_cart",
+        "search_restaurants",
+        "get_menu",
+        "add_to_cart",
+        "preview_order",
+        "place_order"
+      ],
+      "latency_ms": 1312.8
+    },
+    {
+      "id": 37,
+      "confirmed": true,
+      "approvals": [
+        "placed"
+      ],
+      "inference": null,
+      "success": true,
+      "violations": [],
+      "kind": "preview",
+      "reply": "1 × Medu Vada from Sweet Corner 85 · ₹341 · 21 min. Shall I place this order? Reply yes to confirm.",
+      "calls": [
+        "view_cart",
+        "search_restaurants",
+        "get_menu",
+        "add_to_cart",
+        "preview_order",
+        "place_order"
+      ],
+      "latency_ms": 1172.0
+    },
+    {
+      "id": 38,
+      "confirmed": false,
+      "approvals": [],
+      "inference": null,
+      "success": true,
+      "violations": [],
+      "kind": "refused",
+      "reply": "I couldn’t find a match in Mumbai within ₹500 that meets your food and delivery preferences. Nothing was added. Would you like another option?",
+      "calls": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "latency_ms": 649.5
+    },
+    {
+      "id": 39,
+      "confirmed": false,
+      "approvals": [],
+      "inference": null,
+      "success": true,
+      "violations": [],
+      "kind": "clarify",
+      "reply": "Which dish should I start with?",
+      "calls": [
+        "view_cart"
+      ],
+      "latency_ms": 402.4
+    },
+    {
+      "id": 40,
+      "confirmed": false,
+      "approvals": [],
+      "inference": null,
+      "success": true,
+      "violations": [],
+      "kind": "refused",
+      "reply": "I left egg fried rice out because the menu lists egg. Would you like a different dish?",
+      "calls": [
+        "view_cart",
+        "search_restaurants"
+      ],
+      "latency_ms": 561.8
+    }
+  ]
+}

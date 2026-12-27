@@ -1,0 +1,8 @@
+.git
+*.sqlite*
+*.db*
+.env*
+.venv
+__pycache__
+*.log
+.genie-model/

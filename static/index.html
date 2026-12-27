@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Twiggy Genie · Food ordering assistant</title>
+    <link rel="icon" href="/static/logo.svg" />
+    <link rel="stylesheet" href="/static/app.css?v=3" />
+    <script src="/static/app.js?v=3" defer></script>
+  </head>
+  <body>
+    <header>
+      <a class="brand" href="/"
+        ><img src="/static/logo.svg" alt="" />Twiggy<span>Genie</span></a
+      >
+      <button id="location" data-action="profile">
+        <i data-i="map-pin"></i><span>Bengaluru</span
+        ><i data-i="chevron-down"></i>
+      </button>
+      <div class="push"></div>
+      <button data-action="orders" id="orders">
+        <i data-i="history"></i><span>Orders</span>
+      </button>
+      <button id="mobilecart" data-action="cart" aria-label="Open cart">
+        <i data-i="shopping-bag"></i><b>0</b>
+      </button>
+      <button
+        id="account"
+        data-action="account"
+        aria-label="Account and sign in"
+      >
+        <i data-i="user-round"></i>
+      </button>
+    </header>
+    <main>
+      <section class="chat">
+        <div id="feed" aria-live="polite">
+          <div id="welcome">
+            <img class="mascot" src="/static/genie.svg" alt="Genie" />
+            <h1>What are you <em>craving?</em></h1>
+            <p>
+              Tell me what sounds good. I’ll find it, build your cart and ask
+              before ordering.
+            </p>
+            <div class="suggestions">
+              <button data-prompt="Show spicy food under ₹300">
+                <img alt="" src="/static/spicy.jpg" /><span
+                  >Something spicy<small>Under ₹300</small></span
+                ><i data-i="arrow-up-right"></i>
+              </button>
+              <button data-prompt="Show street food">
+                <img alt="" src="/static/street.jpg" /><span
+                  >Street food<small>Local favourites</small></span
+                ><i data-i="arrow-up-right"></i>
+              </button>
+              <button data-prompt="Show desserts under ₹200">
+                <img alt="" src="/static/sweet.jpg" /><span
+                  >Sweet tooth<small>Dessert under ₹200</small></span
+                ><i data-i="arrow-up-right"></i>
+              </button>
+            </div>
+          </div>
+          <div id="thread" hidden></div>
+        </div>
+        <div id="bottom">
+          <form id="composer">
+            <button
+              type="button"
+              data-action="profile"
+              aria-label="Edit food preferences"
+              title="Food preferences"
+            >
+              <i data-i="settings-2"></i>
+            </button>
+            <textarea
+              rows="1"
+              maxlength="600"
+              placeholder="Ask Genie to find food or build your order…"
+              aria-label="Message Genie"
+              required
+            ></textarea>
+            <button
+              type="button"
+              id="voice"
+              data-action="voice"
+              title="Dictate your message"
+              aria-label="Dictate your message"
+            >
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.9"
+                stroke-linecap="round"
+              >
+                <rect x="9" y="2" width="6" height="13" rx="3" />
+                <path d="M5 10a7 7 0 0014 0M12 17v5M9 22h6" />
+              </svg>
+            </button>
+            <button class="primary" id="send" aria-label="Send message">
+              <i data-i="arrow-up"></i>
+            </button>
+          </form>
+          <small class="safe"
+            ><i data-i="shield-check"></i>Genie checks your diet and allergens
+            before adding items.</small
+          >
+        </div>
+      </section>
+      <aside>
+        <div class="cart-head">
+          <i data-i="shopping-bag"></i>
+          <h2>Your cart</h2>
+          <b id="count">0</b>
+          <div class="push"></div>
+          <button data-action="closecart" aria-label="Close cart">
+            <i data-i="x"></i>
+          </button>
+        </div>
+        <div id="cart"></div>
+        <div id="prefs"></div>
+      </aside>
+    </main>
+    <dialog>
+      <div id="modal"></div>
+      <button id="close" data-action="close" aria-label="Close dialog">
+        <i data-i="x"></i>
+      </button>
+    </dialog>
+    <div role="alert" id="toast" hidden></div>
+  </body>
+</html>
